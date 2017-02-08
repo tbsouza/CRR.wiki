@@ -1,6 +1,6 @@
 # CRR Wiki
 
-Codes to create interactive web map to show Brazil informations.
+Codes to create interactive web map using Leaflet to display Brazil informations.
 
 Example of the map created:
 
